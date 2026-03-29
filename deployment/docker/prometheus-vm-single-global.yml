@@ -32,3 +32,8 @@ scrape_configs:
   static_configs:
   - targets:
     - vmauth:8427
+    - vmauth_alert:8427
+- job_name: grafana
+  static_configs:
+  - targets:
+    - grafana:3000
